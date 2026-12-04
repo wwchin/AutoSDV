@@ -19,7 +19,11 @@
       will_overrun_stop_point_dist: 1.0
       assumed_limit_acc: 5.0
       assumed_delay_time: 0.2
-      nominal_latency: 0.01
+      # upstream 0.01 s: the age of the control command when the validator checks it.
+      # On the Jetson that routinely exceeds 10 ms, and each breach was an emergency
+      # stop (58 in one Lab 3 run, 2026-12-03). The controller runs at 30 Hz, so
+      # 0.1 s still catches a controller that has really stalled.
+      nominal_latency: 0.1
       yaw_deviation_error: 1.0
       yaw_deviation_warn: 0.5
 

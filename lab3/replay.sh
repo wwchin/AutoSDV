@@ -4,12 +4,13 @@
 cd "$(git rev-parse --show-toplevel)"
 cfg=$PWD/src/lab/autosdv_lab3/config
 play_launch launch autosdv_launch autosdv.launch.yaml \
-    vehicle_id:=car_b \
+    vehicle_id:=car_c \
     map_path:=$PWD/lab3/map \
     use_gnss:=false \
     use_ntrip:=false \
-    pose_source:=cuda_ndt \
-    cuda_ndt_param_file:=$cfg/ndt_indoor_robin_w.param.yaml \
+    pose_source:=ndt \
+    ndt_param_file:=$cfg/ndt_indoor_builtin.param.yaml \
+    cuda_ndt_param_file:=$cfg/ndt_indoor_builtin.param.yaml \
     ndt_voxel_grid_param_file:=$cfg/localization/voxel_grid_robin_w.param.yaml \
     ndt_random_downsample_param_file:=$cfg/localization/random_downsample_robin_w.param.yaml \
     pointcloud_map_filter_param_path:=$cfg/pointcloud_map_filter_indoor.param.yaml \
