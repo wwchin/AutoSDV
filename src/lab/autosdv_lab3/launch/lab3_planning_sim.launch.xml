@@ -23,6 +23,8 @@
 <launch>
   <arg name="map_path" description="REQUIRED: the team's map folder"/>
   <arg name="rviz" default="true"/>
+  <arg name="enable_object_recognition" default="false"
+       description="true: dummy obstacles reach planning (lab3/add_obstacle.sh); see rc_sim.launch.xml"/>
   <arg name="speed_limit_config" default="$(find-pkg-share autosdv_speed_limit)/config/speed_limit.yaml"
        description="YAML with max_speed_kmh, re-read on change"/>
 
@@ -30,6 +32,7 @@
     <arg name="track_dir" value="$(var map_path)"/>
     <arg name="planning_profile" value="rc"/>
     <arg name="rviz" value="$(var rviz)"/>
+    <arg name="enable_object_recognition" value="$(var enable_object_recognition)"/>
   </include>
 
   <node pkg="autosdv_speed_limit" exec="speed_limit" name="autosdv_speed_limit" output="log">
