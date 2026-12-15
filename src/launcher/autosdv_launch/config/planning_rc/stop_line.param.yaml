@@ -1,0 +1,8 @@
+# AutoSDV planning_profile:=rc. A copy of autoware_launch's stop_line.param.yaml (Autoware 1.5.0);
+# every change is marked `AutoSDV rc:`. See README.md beside this file.
+/**:
+  ros__parameters:
+    stop_line:
+      stop_margin: 0.0
+      stop_duration_sec: 5.0  # AutoSDV rc: 1.0; the final project's parking segment waits a few seconds in the slot
+      hold_stop_margin_distance: 2.0

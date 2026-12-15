@@ -17,6 +17,7 @@ Each file here is a copy of upstream's (Autoware 1.5.0) with the changed lines m
 | `path_optimizer.param.yaml` | `enable_outside_drivable_area_stop` true -> false | a lap's path wraps round the loop; the drivable-area check misjudges it and holds the car at 0 m/s at the start. The lanes, the speed limit and the transmitter remain |
 | `trajectory_checker.param.yaml` | curvature 1.0 -> 1.2 | the car turns at 0.88 m radius (curvature 1.14); 1.0 rejects curves it can drive |
 | `velocity_smoother.param.yaml` | `sparse_min_interval_distance` 4.0 -> 0.5 | far ahead of the car the smoother resamples the path every 4 m; on a 0.9 m-radius U-turn the chords meet at a corner the planning validator rejects (relative angle > 2.0 rad), and the MRM stops the car before the turn. 0.5 drives it (RC planning sim, final-project example map, 2026-12-08) |
+| `stop_line.param.yaml` | `stop_duration_sec` 1.0 -> 5.0 | the final project's parking segment: a stop line in the parking-slot lanelet holds the car for a few seconds, then it continues on the same route |
 
 **Copies to tune.** `obstacle_stop.param.yaml` and `obstacle_slow_down.param.yaml`
 are byte-for-byte copies of upstream's (Autoware 1.5.0, 2026-11-23), and
