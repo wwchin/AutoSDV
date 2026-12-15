@@ -69,7 +69,7 @@
         lateral_margin: # lateral margin between the obstacles and ego's footprint
           nominal:
             default: 0.3
-            unknown: 0.3
+            unknown: 0.1  # AutoSDV rc: 0.3; passing a box on an avoidance shift leaves ~0.3 m, which 0.3 still counts as in the path
             pointcloud: 0.3
           additional: # additional stop margin to the obstacle.
             wheel_off_track_scale: # scale factor for additional stop margin against ego's wheel off-track. Even if this value is set to 0.0, the planner considers the nominal wheel off-track.
