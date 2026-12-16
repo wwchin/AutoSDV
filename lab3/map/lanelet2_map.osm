@@ -914,7 +914,7 @@
     <member type="way" role="right" ref="426"/>
     <tag k="type" v="lanelet"/>
     <tag k="subtype" v="road"/>
-    <tag k="speed_limit" v="12"/>
+    <tag k="speed_limit" v="15"/>
     <tag k="location" v="urban"/>
     <tag k="one_way" v="yes"/>
   </relation>
@@ -952,7 +952,7 @@
     <member type="way" role="right" ref="433"/>
     <tag k="type" v="lanelet"/>
     <tag k="subtype" v="road"/>
-    <tag k="speed_limit" v="8"/>
+    <tag k="speed_limit" v="15"/>
     <tag k="location" v="urban"/>
     <tag k="one_way" v="yes"/>
   </relation>
@@ -961,7 +961,7 @@
     <member type="way" role="right" ref="434"/>
     <tag k="type" v="lanelet"/>
     <tag k="subtype" v="road"/>
-    <tag k="speed_limit" v="12"/>
+    <tag k="speed_limit" v="15"/>
     <tag k="location" v="urban"/>
     <tag k="one_way" v="yes"/>
   </relation>

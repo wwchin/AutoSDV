@@ -891,7 +891,7 @@ enable_zed_object_detection:=true  # ZED camera object detection
 launch_perception:=false           # Disable entire perception module
 
 # Overall speed limit, ON BY DEFAULT: autosdv_speed_limit (src/planning/) publishes the
-# default external velocity limit from max_speed_kmh (3 km/h as shipped, at most 10)
+# default external velocity limit from max_speed_kmh (3 km/h as shipped, at most 15)
 use_speed_limit:=false             # turn it off
 speed_limit_config:=FILE.yaml      # another file; edits apply within a second
 
