@@ -28,7 +28,7 @@
 
       # Measurement gate - effectively disabled, so the pose estimator is
       # trusted as the global reference
-      pose_gate_dist: 50.0  # Large value to trust pose measurements
+      pose_gate_dist: 500.0  # Large value to trust pose measurements
 
     twist_measurement:
       # Twist (velocity) measurement configuration

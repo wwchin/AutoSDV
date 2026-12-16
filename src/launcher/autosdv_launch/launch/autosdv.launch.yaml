@@ -98,6 +98,15 @@ launch:
     default: ""
     description: "IMU source (mpu9250, zed) - empty string uses suite default"
 
+# More than one ZED on the car: name the one the stack opens (its IMU feeds
+# imu_corrector and gyro_odometer). 0 opens whichever the SDK lists first,
+# which is not stable across boots. List them with
+#   env -u DISPLAY -u LD_PRELOAD /usr/local/zed/tools/ZED_Explorer --all
+- arg:
+    name: zed_serial_number
+    default: "0"
+    description: "Serial number of the ZED camera to open (0 = the first one found)"
+
 - arg:
     name: gnss_receiver
     default: ""
@@ -426,6 +435,9 @@ launch:
     -
       name: imu_source
       value: $(var imu_source)
+    -
+      name: zed_serial_number
+      value: $(var zed_serial_number)
     -
       name: gnss_receiver
       value: $(var gnss_receiver)

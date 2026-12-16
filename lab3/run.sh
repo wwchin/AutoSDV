@@ -11,6 +11,7 @@ play_launch launch autosdv_launch autosdv.launch.yaml \
     map_path:=$PWD/lab3/map \
     use_gnss:=false \
     use_ntrip:=false \
+    zed_serial_number:=51152367 \
     pose_source:=cuda_ndt \
     ndt_param_file:=$cfg/ndt_indoor_robin_w.param.yaml \
     cuda_ndt_param_file:=$cfg/ndt_indoor_robin_w.param.yaml \
